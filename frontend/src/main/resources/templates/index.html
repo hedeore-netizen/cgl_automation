@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CGL Automation</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 760px; margin: 3rem auto; padding: 0 1rem; color: #172033; }
+    h1 { margin-bottom: .4rem; }
+    .muted { color: #5b6475; }
+    li { margin: .75rem 0; padding: .8rem 1rem; background: #f1f5f9; border-radius: .5rem; }
+  </style>
+</head>
+<body>
+  <h1>CGL Automation</h1>
+  <p class="muted">A Java frontend, REST backend, and PostgreSQL working together.</p>
+  <h2>Messages from the backend</h2>
+  <ul>
+    <li th:each="message : ${messages}" th:text="${message.text}">Example message</li>
+  </ul>
+</body>
+</html>
